@@ -124,7 +124,7 @@ const DAILY_LESSONS = [
   {title:"Duelkracht opbouwen", intro:"Duelkracht is de kracht in je benen, billen en romp waarmee je sterk staat in een duel.",
    why:"Je hoeft niet de grootste te zijn om duels te winnen. Met een sterke romp en sterke benen sta je stevig en val je minder snel om.",
    steps:["Train je romp met planks en zijplanks.","Train je benen met squats en lunges, zonder gewichten.","Doe dit 2 tot 3 keer per week, kort maar goed."],
-   doe:"Doe 3 rondes: 30 seconden plank, 10 squats en 20 seconden zijplank per kant. 3 minuten. Zet het daarna in je planner voor 2 vaste dagen.", fout:"Zware gewichten gebruiken; voor jongeren werkt je eigen lichaamsgewicht het best en het veiligst.", onthoud:"Sterke romp, sterke benen, sterk in het duel."},
+   doe:"Doe 3 rondes: 30 seconden plank, 10 squats en 20 seconden zijplank per kant. 3 minuten. Zet het daarna in je agenda voor 2 vaste dagen.", fout:"Zware gewichten gebruiken; voor jongeren werkt je eigen lichaamsgewicht het best en het veiligst.", onthoud:"Sterke romp, sterke benen, sterk in het duel."},
   {title:"Voorbereiden op een duel", intro:"Een duel win je vaak al voordat het begint, door goed te staan en de bal te lezen.",
    why:"Wie eerder ziet waar de bal heen gaat en al goed staat, is net iets eerder dan de tegenstander.",
    steps:["Kijk naar de bal én naar je tegenstander, steeds afwisselend.","Zorg dat je op je voorvoeten staat, klaar om te starten.","Zoek contact met je schouder voordat de bal er is, zodat je je plek pakt."],

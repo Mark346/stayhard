@@ -105,7 +105,7 @@ TIPS.push(
   LH("Je bed opmaken met muziek", "Leuker en sneller.", "Zet één nummer op.", "slapen"),
   LH("Even uitstrekken na het eten", "Goed voor je rug.", "Strek je armen omhoog en buig opzij.", "herstel"),
   LH("Een complimentje voor jezelf", "Wees ook aardig voor jezelf.", "Zeg één ding dat je goed deed.", "hoofd"),
-  LH("Je planner openen in de ochtend", "Weten wat er komt geeft rust.", "Kijk 1 minuut bij het ontbijt.", "hoofd"),
+  LH("Je agenda openen in de ochtend", "Weten wat er komt geeft rust.", "Kijk 1 minuut bij het ontbijt.", "hoofd"),
   LH("Je schoolspullen klaarzetten", "Geen stress in de ochtend.", "Zet ze bij je tas voor je gaat slapen.", "hoofd"),
   LH("Een slok water na de wc", "Een makkelijk moment.", "Neem een slok als je je handen hebt gewassen.", "drinken"),
   LH("Telefoon weg zodra je in bed ligt", "Bed is voor slapen.", "Leg hem weg zodra je in bed ligt.", "slapen"),

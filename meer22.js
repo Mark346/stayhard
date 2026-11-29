@@ -128,7 +128,7 @@ UITDAGINGEN15.push(
   U15("wendingen", "↩️", "15 dagen wendingen", "Sneller draaien met de bal.",
     (n, r) => rust15(n) ? "Rustdag: rustig dribbelen." : r(10 + n * 2) + " wendingen om een pion: zool, binnenkant, buitenkant en Cruijff."),
   U15("ochtend", "🌅", "15 dagen ochtendroutine", "Elke dag goed beginnen.",
-    (n, r) => "Doe vandaag een hele ochtendroutine uit Planner → Routines" + (n > 7 ? ", plus " + r(2) + " lichte habits." : ".")),
+    (n, r) => "Doe vandaag een hele ochtendroutine uit Routines" + (n > 7 ? ", plus " + r(2) + " lichte habits." : ".")),
   U15("recept", "🍳", "15 dagen samen koken", "Elke dag een gezond recept.",
     (n, r) => rust15(n) ? "Rustdag: help met afruimen." : "Maak of help met een recept uit " + ["Ontbijt","Lunch","Avondeten","Snacks","Drankjes"][(n - 1) % 5] + "."),
   U15("zondag", "😌", "15 dagen rust en herstel", "Beter herstellen na trainingen en wedstrijden.",

@@ -125,7 +125,7 @@ const PRODUCTS = [
 const shopUrl = p => p.shop === "ah" ? "https://www.ah.nl/zoeken?query=" + encodeURIComponent(p.q) : "https://www.bol.com/nl/nl/s/?searchtext=" + encodeURIComponent(p.q);
 
 // ================= Vaste week: trainingen, gym en wedstrijd =================
-// Dag 0 = maandag ... 6 = zondag. type: "training", "gym", "wedstrijd" of "anders". Aan te passen in de app (Planner → Voorbeelddag).
+// Dag 0 = maandag ... 6 = zondag. type: "training", "gym", "wedstrijd" of "anders". Aan te passen in de app (Routines → Voorbeelddag).
 const SCHED_DEFAULT = {
   0: [{type:"training", start:"08:30", hours:1}, {type:"training", start:"18:30", hours:1.5}],
   3: [{type:"training", start:"08:30", hours:1}, {type:"gym", start:"11:00", hours:1}, {type:"training", start:"18:30", hours:1.5}],

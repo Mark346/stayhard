@@ -49,7 +49,7 @@ const EXCUSES = [
   ["Ik ben niet getalenteerd.", "Hard werken verslaat talent als talent niet hard werkt."],
   ["Ik heb pech gehad.", "Pech gebeurt. Wat je daarna doet, bepaal jij."],
   ["De scheidsrechter was slecht.", "Je kunt hem niet veranderen. Je eigen spel wel."],
-  ["Ik vergeet het steeds.", "Zet het in je planner of hang een briefje op je spiegel."],
+  ["Ik vergeet het steeds.", "Zet het in je agenda of hang een briefje op je spiegel."],
   ["Het is saai.", "Maak er een spel van: tel, time of daag jezelf uit."],
   ["Ik heb het al een keer geprobeerd.", "Eén keer is niet genoeg. Profs oefenen duizenden keren."],
   ["Ik ben nog te jong.", "De beste spelers begonnen juist jong met hard werken."],

@@ -140,7 +140,7 @@ BIG_HABITS.push(
   {title:"Een maand elke wedstrijd terugkijken", text:"Wie terugkijkt, leert van elke wedstrijd.", how:"Schrijf na elke wedstrijd 1 goed ding en 1 leerpunt op.", size:"groot"},
   {title:"Een week 9 uur slaap op trainingsdagen", text:"Na een trainingsdag heeft je lichaam extra slaap nodig.", how:"Ga op trainingsdagen meteen na het herstel naar bed.", size:"groot"},
   {title:"Een week voor elke training een banaan", text:"Goede brandstof voor elke training.", how:"Eet een uur voor elke training een banaan of krentenbol.", size:"groot"},
-  {title:"Een maand een voetbaldoel per week", text:"Elke week een klein doel geeft focus.", how:"Schrijf elke maandag een doel in je planner en check het op zondag.", size:"groot"}
+  {title:"Een maand een voetbaldoel per week", text:"Elke week een klein doel geeft focus.", how:"Schrijf elke maandag een doel in je agenda en check het op zondag.", size:"groot"}
 );
 
 // ---------- Uitdagingen ----------
@@ -415,7 +415,7 @@ RECOVERY_TIPS.push(
   {title:"Een warme maaltijd na een wedstrijd", text:"Je lichaam heeft na een wedstrijd veel brandstof nodig.", how:"Eet binnen 2 uur na de wedstrijd een goede maaltijd met eiwit en koolhydraten.", theme:"herstel"},
   {title:"Plassen-check na het sporten", text:"Lichtgele plas betekent dat je genoeg hebt gedronken.", how:"Is hij donker? Drink nog 2 glazen water.", theme:"herstel"},
   {title:"Geen zware training de dag voor een wedstrijd", text:"Je wilt fris aan de wedstrijd beginnen.", how:"Doe op vrijdag alleen lichte techniek.", theme:"herstel"},
-  {title:"Wissel zware en lichte dagen af", text:"Zo krijgt je lichaam tijd om sterker te worden.", how:"Kijk in je planner of er na elke zware dag een lichte dag komt.", theme:"herstel"},
+  {title:"Wissel zware en lichte dagen af", text:"Zo krijgt je lichaam tijd om sterker te worden.", how:"Kijk in je agenda of er na elke zware dag een lichte dag komt.", theme:"herstel"},
   {title:"Rustig ademen na het sporten", text:"Je hartslag zakt sneller als je rustig ademt.", how:"Adem na de training 1 minuut rustig in door je neus en uit door je mond.", theme:"herstel"},
   {title:"Stretch niet te hard", text:"Rekken mag trekken, maar nooit pijn doen.", how:"Rek tot je het voelt en blijf daar rustig ademen.", theme:"herstel"},
   {title:"Luister naar spierpijn", text:"Een beetje spierpijn is normaal na een zware training.", how:"Doe de dag erna rustig aan en beweeg licht.", theme:"herstel"},

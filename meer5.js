@@ -220,9 +220,9 @@ TIPS.push(
   HB("Kijk naar de scheidsrechter met respect", "De scheidsrechter doet zijn best.", "Accepteer een beslissing zonder te klagen."),
   HB("Na verlies: wat leer ik?", "Verlies is een les.", "Bedenk na een verloren wedstrijd één leerpunt."),
   HB("Na winst: wat ging goed?", "Ook na winst kun je leren.", "Bedenk na een gewonnen wedstrijd wat goed ging."),
-  HB("Plan je week op zondag", "Een plan geeft rust.", "Zet op zondag je trainingen en doelen in je planner."),
+  HB("Plan je week op zondag", "Een plan geeft rust.", "Zet op zondag je trainingen en doelen in je agenda."),
   HB("Kijk in je voorbeeldweek", "Je voorbeeldweek helpt je dag in te delen.", "Kijk elke ochtend even in je voorbeelddag."),
-  HB("Huiswerk in je planner", "Een planner helpt je niets te vergeten.", "Zet je huiswerk ook in je weekplanner."),
+  HB("Huiswerk in je agenda", "Een agenda helpt je niets te vergeten.", "Zet je huiswerk ook in je agenda."),
   HB("Spullen dezelfde plek", "Een vaste plek scheelt zoeken.", "Leg je voetbalspullen altijd op dezelfde plek."),
   HB("Schoenen zelf poetsen", "Zelf je schoenen poetsen leert je zorgen voor je spullen.", "Poets na een natte training je schoenen."),
   HB("Fiets checken", "Een goede fiets is veilig.", "Kijk of je banden hard genoeg zijn en je licht werkt."),
@@ -262,7 +262,7 @@ BIG_HABITS.push(
   BH("Een maand je bidon elke training leeg", "Genoeg drinken tijdens de training helpt je presteren.", "Zorg dat je bidon na elke training leeg is."),
   BH("Een week elke dag 5 minuten ademhalen", "Ademhaling helpt bij spanning en focus.", "Doe elke dag 5 minuten rustig ademen."),
   BH("Een maand elke week je schoenen poetsen", "Goede schoenen gaan langer mee.", "Poets elke zondag je voetbalschoenen."),
-  BH("Een week elke avond je dag in je planner afvinken", "Afvinken geeft een goed gevoel.", "Vink elke avond af wat je hebt gedaan.")
+  BH("Een week elke avond je taken van vandaag afvinken", "Afvinken geeft een goed gevoel.", "Vink elke avond af wat je hebt gedaan.")
 );
 
 // ---------- Herstel-tips ----------

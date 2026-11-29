@@ -176,3 +176,9 @@ Bovenaan Start schrijf je elke dag je taken op. Afgevinkte taken geven punten (k
 
 ## Update: Video's bij Speler (videos-pro.js)
 - Nieuw onderwerp Speler → Video's met 33 filmpjes over gezond eten, drinken, slaap en herstel, blessures voorkomen, kracht en snelheid, slimmer spelen, mentaliteit en prof worden.
+
+## Update 29 november 2026
+- Taken voor vandaag: de groep "🏆 Prof worden" bij de ideeën is weg.
+- Extra: de timer is weg. Extra heeft nu "Wat doen?" en "Ademen".
+- De weekplanner is weg, net als alle "+ Planner"-knoppen. Het tabblad heet nu **Routines** en heeft Routines en Voorbeelddag.
+- Tips die naar de planner verwezen, zeggen nu "agenda" of "taken van vandaag".

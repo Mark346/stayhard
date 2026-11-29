@@ -104,7 +104,7 @@ MOTIVATION.push(
 // ---------- Habits ----------
 TIPS.push(
   LH("Één minuut rekken na het opstaan", "Je spieren worden rustig wakker.", "Rek je armen, rug en benen even.", "herstel"),
-  LH("Kijk even naar je planner", "Dan weet je wat je vandaag gaat doen.", "Doe het bij het ontbijt.", "hoofd"),
+  LH("Kijk even naar je agenda", "Dan weet je wat je vandaag gaat doen.", "Doe het bij het ontbijt.", "hoofd"),
   LH("Water drinken na het tandenpoetsen", "Een makkelijk moment om te drinken.", "Neem een paar slokken na het poetsen.", "drinken"),
   LH("Je schoenen uit bij de deur", "Een schoon huis en een vaste plek voor je schoenen.", "Zet ze altijd op dezelfde plek.", "hoofd"),
   LH("Een glimlach naar een teamgenoot", "Een glimlach maakt het team vrolijker.", "Doe het bij het begin van de training.", "hoofd"),

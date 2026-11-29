@@ -109,7 +109,7 @@ MOTIVATION.push(
 
 // ---------- Blessures voorkomen ----------
 PREVENTIE.push(
-  PV("📅", "#4338CA", "Plan je rust", "Hele lichaam", "Wie rust plant, raakt minder snel overbelast.", "Zet je rustdag in je planner.", "Elke week", ""),
+  PV("📅", "#4338CA", "Plan je rust", "Hele lichaam", "Wie rust plant, raakt minder snel overbelast.", "Zet je rustdag in je agenda.", "Elke week", ""),
   PV("🧘", "#0891B2", "Rekken na de zaterdag", "Benen", "Na de wedstrijd zijn je benen moe.", "Doe de strekroutine 'Na de zaterdagwedstrijd'.", "12 minuten", ""),
   PV("🦵", "#DB2777", "Liezen soepel na het schieten", "Lies", "Na veel schieten kunnen je liezen stijf zijn.", "Vlinder en lies rekken na de training.", "1 minuut", "Vlinder")
 );

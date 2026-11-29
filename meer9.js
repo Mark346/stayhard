@@ -10,7 +10,7 @@ FOCUS_TIPS.push(
   FT("Muziek als knop", "Een vast liedje kan je in de goede stemming brengen.", "Luister voor elke wedstrijd hetzelfde nummer.", "Op weg naar de wedstrijd"),
   FT("Scherm uit tijdens het eten", "Rustig eten zonder scherm helpt je hoofd ontspannen.", "Leg je telefoon weg tijdens maaltijden.", "Thuis"),
   FT("Een rustige plek voor huiswerk", "Een vaste, opgeruimde plek helpt je focussen.", "Maak je huiswerk altijd op dezelfde plek, zonder telefoon.", "Huiswerk"),
-  FT("Plan je dag", "Wie weet wat er komt, hoeft er niet steeds over na te denken.", "Kijk elke ochtend kort in je planner.", "Elke ochtend"),
+  FT("Plan je dag", "Wie weet wat er komt, hoeft er niet steeds over na te denken.", "Kijk elke ochtend kort in je agenda.", "Elke ochtend"),
   FT("Ontspannen schouders", "Gespannen schouders betekenen een gespannen hoofd.", "Trek je schouders naar je oren en laat ze los. Doe het 3 keer.", "Voor de wedstrijd"),
   FT("Hoofd omhoog na tegengoal", "Na een tegengoal kijkt iedereen naar de grond. Jij niet.", "Kijk omhoog, klap in je handen en roep je team op.", "Wedstrijd"),
   FT("Vergeet het publiek", "Ouders langs de lijn kunnen je afleiden.", "Luister naar je trainer en je teamgenoten, niet naar het publiek.", "Wedstrijd"),

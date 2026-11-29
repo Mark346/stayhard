@@ -62,7 +62,7 @@ TIPS.push(
   // herstel
   HT("Rekken na elke training", "Rekken houdt je soepel.", "Doe een strekroutine van 5 minuten.", "herstel"),
   HT("Foamrollen 's avonds", "Losse spieren slapen beter.", "Rol 5 minuten je benen.", "herstel"),
-  HT("Een rustdag plannen", "Rust hoort bij trainen.", "Zet één rustdag per week in je planner.", "herstel"),
+  HT("Een rustdag plannen", "Rust hoort bij trainen.", "Zet één rustdag per week in je agenda.", "herstel"),
   HT("Benen omhoog na een wedstrijd", "Je benen herstellen sneller.", "Lig 5 minuten met je benen tegen de muur.", "herstel"),
   HT("Warme kleren na de training", "Afkoelen kan je spieren stijf maken.", "Trek direct na de training een warme trui aan.", "herstel"),
   HT("Een warme douche na koud weer", "Warmte ontspant je spieren.", "Neem na een koude training een warme douche.", "herstel")
@@ -88,7 +88,7 @@ TIPS.push(
   LH("Een stuk fruit in je jaszak", "Altijd iets gezonds bij je.", "Stop er een mandarijn in.", "eten"),
   LH("Je schoenen netjes in je tas", "Een opgeruimde tas geeft rust.", "Gebruik een schoenenzak.", "hoofd"),
   LH("Even rechtop staan na het eten", "Goed voor je vertering.", "Sta even op en loop een paar stappen.", "bewegen"),
-  LH("Je planner checken voor het slapen", "Dan weet je wat morgen komt.", "Kijk 1 minuut in je planner.", "hoofd"),
+  LH("Je agenda checken voor het slapen", "Dan weet je wat morgen komt.", "Kijk 1 minuut in je agenda.", "hoofd"),
   LH("Een high five aan je ouders", "Een vrolijk moment samen.", "Geef er een als je thuiskomt.", "hoofd"),
   LH("Je kuiten even rekken bij het tandenpoetsen", "Twee dingen tegelijk.", "Zet één been naar achteren en rek je kuit.", "herstel"),
   LH("Een slok water voor je naar bed gaat", "Een klein beetje drinken voor de nacht.", "Niet te veel, één of twee slokken.", "drinken"),

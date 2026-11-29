@@ -699,7 +699,7 @@ html.nacht .ws-glas.vol{background:#1E3A5F;border-color:#2563EB}
     <header>
       <div class="eyebrow">Gezond leven</div>
       <h1 id="gz-title">Kleine habits, <em>groot verschil</em></h1>
-      <p class="intro" id="gz-intro">Kleine habits voor vandaag en grote habits voor een hele week. Zet ze in je planner.</p>
+      <p class="intro" id="gz-intro">Kleine habits voor vandaag en grote habits voor een hele week. Zet ze bij je taken van vandaag.</p>
     </header>
     <div class="seg" role="group" aria-label="Kies"><button type="button" id="seg-hab" aria-pressed="true">Habits</button><button type="button" id="seg-rcp" aria-pressed="false">Recepten</button></div>
     <div id="habwrap" class="view">
@@ -726,33 +726,32 @@ html.nacht .ws-glas.vol{background:#1E3A5F;border-color:#2563EB}
   <section class="view" id="v-extra" hidden>
     <header>
       <div class="eyebrow">Extra</div>
-      <h1 id="ex-title">Timer en <em>wekker</em></h1>
-      <p class="intro" id="ex-intro">Aftellen, intervaltraining of een stopwatch.</p>
+      <h1 id="ex-title">Wat kan ik <em>doen</em>?</h1>
+      <p class="intro" id="ex-intro">Beantwoord 7 vragen en krijg 3 ideeën die passen bij jouw tijd, plek, spullen en doel.</p>
     </header>
-    <div class="seg seg3" role="group" aria-label="Kies"><button type="button" id="ex-seg-timer" aria-pressed="true">Timer</button><button type="button" id="ex-seg-doen" aria-pressed="false">Wat doen?</button><button type="button" id="ex-seg-adem" aria-pressed="false">Ademen</button></div>
-    <div id="ex-timer" class="view"><div id="starttimer"></div></div>
-    <div id="ex-doen" class="view" hidden><div id="watdoen"></div></div>
+    <div class="seg" role="group" aria-label="Kies"><button type="button" id="ex-seg-doen" aria-pressed="true">Wat doen?</button><button type="button" id="ex-seg-adem" aria-pressed="false">Ademen</button></div>
+    <div id="ex-doen" class="view"><div id="watdoen"></div></div>
     <div id="ex-adem" class="view" hidden></div>
   </section>
 
   <section class="view" id="v-planner" hidden>
     <header>
-      <div class="eyebrow" id="weeklabel">Deze week</div>
-      <h1>Mijn <em>weekplanner</em></h1>
-      <p class="intro">Tik bij een oefening of habit op <b>+ Planner</b>, of typ zelf iets bij een dag. Je kunt per dag ook een notitie schrijven.</p>
+      <div class="eyebrow">Routines</div>
+      <h1>Routines en <em>voorbeelddag</em></h1>
+      <p class="intro">Voorbeelden van een goede ochtend, avond en wedstrijddag, en hoe je dag eruit kan zien.</p>
     </header>
-    <div class="seg seg3" role="group" aria-label="Kies"><button type="button" id="seg-week" aria-pressed="true">Weekplanner</button><button type="button" id="seg-voorbeeld" aria-pressed="false">Voorbeelddag</button><button type="button" id="seg-routine" aria-pressed="false">Routines</button></div>
-    <div id="routines" class="view" hidden></div>
+    <div class="seg" role="group" aria-label="Kies"><button type="button" id="seg-routine" aria-pressed="true">Routines</button><button type="button" id="seg-voorbeeld" aria-pressed="false">Voorbeelddag</button></div>
+    <div id="routines" class="view"></div>
     <div id="voorbeeld" class="view" hidden>
-      <p class="intro">Zo kan je dag eruitzien, met je vaste trainingen en de taken uit de app van vandaag. Kies een dag om die te bekijken. Je trainingen zet je zelf in je weekplanner.</p>
+      <p class="intro">Zo kan je dag eruitzien, met je vaste trainingen en de taken uit de app van vandaag. Kies een dag om die te bekijken. Je vaste trainingen pas je onderaan aan.</p>
       <div class="seg" role="group" aria-label="Soort week"><button type="button" id="vd-school" aria-pressed="true">Schoolweek</button><button type="button" id="vd-vrij" aria-pressed="false">Week zonder school</button></div>
       <div class="daypick" id="daypick"></div>
       <div class="daytype" id="daytype"></div>
       <div class="timeline" id="timeline"></div>
-      <div class="actions"><button class="btn play" type="button" id="tasks2plan">Zet de taken in mijn planner</button><span id="vdsave"></span></div>
+      <span id="vdsave" hidden></span>
       <details class="fixedset" id="fixedset"><summary>Mijn vaste week aanpassen (trainingen, gym, wedstrijd)</summary><div id="fixrows"></div></details>
     </div>
-    <div id="wk" class="view">
+    <div id="wk" class="view" hidden>
     <div class="progress" aria-hidden="true"><i id="prog"></i></div>
     <div class="updated" id="progtxt"></div>
     <form class="addform" id="addform">
@@ -816,7 +815,7 @@ html.nacht .ws-glas.vol{background:#1E3A5F;border-color:#2563EB}
     <button class="tab" role="tab" data-v="mindset" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Mindset</button>
     <button class="tab" role="tab" data-v="opslag" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M6 3h12v18l-6-4-6 4z"/></svg>Opslag</button>
     <button class="tab" role="tab" data-v="speler" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M7 6H4a3 3 0 0 0 3 4M17 6h3a3 3 0 0 1-3 4M12 14v4M8 21h8M9 18h6"/></svg>Speler</button>
-    <button class="tab" role="tab" data-v="planner" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M8 14l2 2 4-4"/></svg>Planner</button>
+    <button class="tab" role="tab" data-v="planner" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><rect x="3.5" y="5" width="17" height="15" rx="2.5"/><path d="M3.5 10h17M8 3v4M16 3v4M8 14l2 2 4-4"/></svg>Routines</button>
     <button class="tab" role="tab" data-v="extra" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><path d="M16.75 14v6M13.75 17h6"/></svg>Extra</button>
   </div>
 </nav>
@@ -1213,7 +1212,6 @@ function renderMijnDag() {
     ...(a30.length ? [["🏁 Mijn challenges", a30.map(u => [u.title + " (dag " + dag30(get30()[u.id], u.len || 30) + ")", "gemiddeld"])]] : []),
     ["⚽ Voetbal", [["15 minuten voeten trainen","gemiddeld"],["Training gedaan","groot"],["100 keer jongleren (in totaal)","gemiddeld"],["Partijtje met vrienden","groot"],["Een speler of wedstrijd analyseren","klein"]]],
     ["💪 Kracht en conditie", [["Krachttraining 20 minuten","groot"],["Buikspieren 10 minuten","gemiddeld"],["20 minuten hardlopen of fietsen","groot"],["Touwtjespringen 5 minuten","klein"],["Benen-training 15 minuten","gemiddeld"],["Core-training 15 minuten","gemiddeld"],["Bovenlichaam-training 15 minuten","gemiddeld"],["Blessurepreventie-oefeningen","gemiddeld"]]],
-    ["🏆 Prof worden", [["Training gedaan met 100% inzet, van begin tot eind","gemiddeld"],["Als eerste op de training, als laatste weg","klein"],["Trainer na de training om één verbeterpunt gevraagd","klein"],["Leerpunt van de training opgeschreven","klein"],["Extra uur trainen op je zwakste punt","groot"],["Extra training met een teamgenoot (een uur)","groot"],["Zelf een warming-up van 15 minuten gedaan","klein"],["Een topspeler op jouw positie bestudeerd: 3 dingen opgeschreven","gemiddeld"],["Weekdoel gemaakt en opgeschreven","klein"],["Trainingsplan voor deze week gemaakt","gemiddeld"],["10 minuten visualiseren: je beste acties in je hoofd","klein"],["Na een fout op de training meteen doorgegaan","klein"],["De hele dag gezond gegeten: geen snoep, chips of frisdrank","gemiddeld"],["Eiwitrijk gegeten binnen een uur na het sporten","klein"],["Goed gegeten en gedronken voor de training","klein"],["9 uur of meer geslapen","klein"],["Hersteldag goed gebruikt: rekken, wandelen en vroeg slapen","gemiddeld"],["Conditietraining 30 minuten (duurloop)","groot"],["Krachttraining 45 minuten","groot"],["Mobiliteit en blessurepreventie 20 minuten","gemiddeld"],["Teamgenoten aangemoedigd en meegeholpen op de training","klein"]]],
     ["🥽 VR", [["VR (15 minuten)","gemiddeld"],["VR 2 (15 minuten)","gemiddeld"],["VR 3 (15 minuten)","gemiddeld"]]],
     ["🚶 Rustig bewegen", [["20 minuten wandelen","klein"],["Wandelen na het eten","klein"],["Naar school of training gefietst","klein"],["10 minuten rustig rekken","klein"],["10 minuten yoga of mobiliteit","klein"],["5 minuten rustig touwtjespringen","klein"],["Balletje trappen met een vriend","gemiddeld"],["5 minuten hooghouden","klein"],["Rustig zwemmen","gemiddeld"],["Tafeltennis of badminton","gemiddeld"]]],
     ["🌱 Kleine dingen", [["Bed opgemaakt","klein"],["2 liter water gedronken","klein"],["Groente bij het eten","klein"],["Fruit gegeten","klein"],["Ontbijt gegeten","klein"],["Tas klaargezet voor morgen","klein"],["Schermen een uur voor bedtijd weg","klein"],["Op tijd naar bed","klein"],["10 minuten gelezen","klein"],["Kamer gelucht","klein"],["Eigen lunch klaargemaakt","klein"]]],
@@ -1492,7 +1490,7 @@ const WKD_X = [
   ["eten","Plan je eten voor de wedstrijddag",10,"kb","","gr","a","voor","Wat eet je en hoe laat?",["Ontbijt 3 uur voor de aftrap.","Kleine snack 1 uur ervoor.","Na de wedstrijd: drinken en eiwit."]],
   ["school","Focusblok van 25 minuten",25,"kb","","vgr","a","","25 minuten werken zonder telefoon, dan 5 minuten pauze.",["Telefoon in een andere kamer.","Timer bij Extra op 25 minuten.","Eén taak tegelijk."]],
   ["school","Woordjes leren met flashcards",15,"kb","","gr","a","","Steeds kort herhalen werkt beter dan één keer lang.",["Maak 20 kaartjes.","Wat je fout hebt, nog een keer.","Morgen opnieuw."]],
-  ["school","Week plannen",15,"kb","","gr","a","","Zet school, training en wedstrijden in je planner.",["Open de Planner.","Zet toetsen en trainingen erin.","Plan wanneer je leert."]],
+  ["school","Week plannen",15,"kb","","gr","a","","Zet school, training en wedstrijden in de agenda van je telefoon.",["Open de agenda op je telefoon.","Zet toetsen en trainingen erin.","Plan wanneer je leert."]],
   ["techniek","Snelle voetjes zonder bal",5,"kbt","","vg","a","","Snelle voeten heb je ook zonder bal nodig.",["Tik 20 seconden zo snel mogelijk op de plaats.","20 seconden rust.","5 keer, en wissel van voet voorop."]],
   ["techniek","Kijk-oefening: scannen",5,"kbt","","vgr","a","","Topspelers kijken steeds over hun schouder. Dat kun je oefenen.",["Loop door de kamer of tuin.","Kijk elke 3 tellen over je schouder.","Noem wat je ziet."]],
   ["conditie","5 minuten springen",5,"kbt","","v","a","","Kort en pittig: je hartslag gaat omhoog.",["30 seconden jumping jacks.","30 seconden op de plaats rennen met knieën hoog.","5 rondes."]],
@@ -1822,14 +1820,14 @@ function chooseDay(entry) {
   document.body.append(bg, sh); grid.querySelector("button").focus();
 }
 function planBtn(entry) {
-  const b = el("button", "btn add", "+ Planner"); b.type = "button"; b.onclick = () => chooseDay(entry); return b;
+  return document.createTextNode("");
 }
 function renderPlanner() {
   const p = getPlan(), done = getDone(), week = $("#week");
   week.textContent = "";
   let total = 0, ok = 0;
   const end = dateOf(6);
-  $("#weeklabel").textContent = "Week van " + monday.toLocaleDateString("nl-NL", {day:"numeric", month:"short"}) + " t/m " + end.toLocaleDateString("nl-NL", {day:"numeric", month:"short"});
+  if ($("#weeklabel")) $("#weeklabel").textContent = "Week van " + monday.toLocaleDateString("nl-NL", {day:"numeric", month:"short"}) + " t/m " + end.toLocaleDateString("nl-NL", {day:"numeric", month:"short"});
   DAYS.forEach((d, i) => {
     const iso = isoOf(dateOf(i));
     const box = el("section", "pday" + (i === todayIdx ? " today" : ""));
@@ -2368,7 +2366,7 @@ function renderRecepten() {
 }
 function gezondSeg(w) { $("#seg-hab").setAttribute("aria-pressed", w === "hab"); $("#seg-rcp").setAttribute("aria-pressed", w === "rcp"); $("#habwrap").hidden = w !== "hab"; $("#recepten").hidden = w !== "rcp"; if (w === "rcp") renderRecepten();
   $("#gz-title").innerHTML = w === "rcp" ? "Gezonde <em>recepten</em>" : "Kleine habits, <em>groot verschil</em>";
-  $("#gz-intro").textContent = w === "rcp" ? "Brandstof voor je spel: ontbijt, eten voor en na het sporten, lunch, avondeten, snacks en drankjes." : "Kleine habits voor vandaag en grote habits voor een hele week. Zet ze in je planner."; }
+  $("#gz-intro").textContent = w === "rcp" ? "Brandstof voor je spel: ontbijt, eten voor en na het sporten, lunch, avondeten, snacks en drankjes." : "Kleine habits voor vandaag en grote habits voor een hele week. Zet ze bij je taken van vandaag."; }
 $("#seg-hab").onclick = () => gezondSeg("hab"); $("#seg-rcp").onclick = () => gezondSeg("rcp");
 
 // ---------- mindset ----------
@@ -3129,7 +3127,7 @@ function dayPlan(i, free = vdFree) {
     else if (!T.some(t => t.title.startsWith("Dagles"))) add(lastEnd + 30, "Dagles (5 min)", les.title);
     if (!type && acts.some(a => a.type === "kracht")) type = {name:"Krachttrainingsdag", text:"Vandaag " + hrs(acts.find(a => a.type === "kracht").hours) + " krachttraining met je eigen lichaamsgewicht. Rustig tempo en goede techniek zijn belangrijker dan veel herhalingen."};
     if (!type) type = {name:"Dag met " + acts.map(actName).join(" en ").toLowerCase(), text:"Plan je dag rondom je vaste activiteiten."};
-    if (i === 6) add(17 * 60, "Week plannen", "Zet je trainingen en doelen in je planner");
+    if (i === 6) add(17 * 60, "Week plannen", "Zet je trainingen en doelen in je agenda");
     if (trainings.length < 2 && !match && !busy(16 * 60 + 30, 17 * 60)) add(T.some(t => t.m === 16 * 60 + 30) ? 14 * 60 : 16 * 60 + 30, "Trucje oefenen (10 min)", trickToday.title, true);
     const bed = nextIsMatch ? 21 * 60 : (lastEnd >= 20 * 60 ? Math.max(21 * 60 + 15, lastEnd + 45) : 21 * 60);
     add(bed - 15, "Schermen uit", "");
@@ -3152,7 +3150,7 @@ function dayPlan(i, free = vdFree) {
     add(10 * 60 + 30, "Actief herstel", "20 minuten wandelen of rustig fietsen", true);
     add(11 * 60 + 15, "Rekken (10 min)", rec.title + " en de rest uit Herstel");
     add(14 * 60, "Voetbal IQ", iq.item.title);
-    add(17 * 60, "Week plannen", "Zet je trainingen en doelen in je planner");
+    add(17 * 60, "Week plannen", "Zet je trainingen en doelen in je agenda");
     add(20 * 60 + 45, "Schermen uit", "");
     add(21 * 60, "Naar bed", free ? "Uitgerust de nieuwe week in" : "Morgen weer school");
   } else {
@@ -3283,20 +3281,10 @@ function renderVoorbeeld(skipEditor) {
   items.forEach(t => { const r = el("div", "tl" + (t.key ? " key" : "")); const x = el("div"); x.append(el("b", null, t.title)); if (t.sub) x.append(el("span", null, t.sub)); r.append(el("time", null, toHM(t.m)), x); tl.append(r); });
   if (!skipEditor) renderSchedEditor();
 }
-$("#tasks2plan").onclick = () => {
-  const {items} = dayPlan(vdDay), p = getPlan();
-  const skip = /^(Opstaan|School|Lessen op school|Naar bed|Schermen uit|Uitslapen|Fietsen|Training$|Krachttraining$|Wedstrijd$|Gym op school$)/;
-  let n = 0;
-  items.filter(t => !skip.test(t.title)).forEach(t => {
-    const title = toHM(t.m) + " " + t.title;
-    if (!p[vdDay].some(e => e.title === title)) { p[vdDay].push({id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), kind:"Voorbeelddag", title, meta: t.sub || ""}); n++; }
-  });
-  store("dagstart-plan", p); renderPlanner(); toast(n ? n + " taken gepland op " + DAYS[vdDay].toLowerCase() : "Die taken staan er al in");
-};
+let plNu = "routine";
 function plannerSeg(which) {
-  $("#seg-week").setAttribute("aria-pressed", which === "week"); $("#seg-voorbeeld").setAttribute("aria-pressed", which === "voorbeeld");
-  $("#seg-routine").setAttribute("aria-pressed", which === "routine");
-  $("#wk").hidden = which !== "week"; $("#voorbeeld").hidden = which !== "voorbeeld"; $("#routines").hidden = which !== "routine";
+  plNu = which; $("#seg-voorbeeld").setAttribute("aria-pressed", which === "voorbeeld");
+  $("#seg-routine").setAttribute("aria-pressed", which === "routine"); $("#voorbeeld").hidden = which !== "voorbeeld"; $("#routines").hidden = which !== "routine";
   if (which === "routine") renderRoutines();
   if (which === "voorbeeld") renderVoorbeeld();
 }
@@ -3317,7 +3305,7 @@ function routineCard(r) {
   pb.onclick = () => { const p = getPlan(), k = todayIdx; let n = 0;
     [...cur().stappen, ...(r.extra || []).map(x => ["", x])].forEach(([t, w]) => { const title = (/^\d/.test(t) ? t + " " : "") + w; if (!p[k].some(x => x.title === title)) { p[k].push({id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), kind:"Routine", title, meta: r.title + (r.v2 ? " (versie " + (ver + 1) + ")" : "")}); n++; } });
     store("dagstart-plan", p); renderPlanner(); toast(n ? n + " stappen gepland voor vandaag" : "Die stappen staan er al in"); };
-  act.append(pb, saveBtn("Routine", r.title, {text: r.waarom}));
+  act.append(saveBtn("Routine", r.title, {text: r.waarom}));
   b.append(meta, el("h3", null, r.title));
   if (r.v2) {
     const sw = el("div", "rtver"); sw.setAttribute("role", "group"); sw.setAttribute("aria-label", "Kies een versie");
@@ -3331,22 +3319,21 @@ function routineCard(r) {
 }
 function renderRoutines() {
   const box = $("#routines"); box.textContent = "";
-  box.append(el("p", "intro", "Voorbeelden van een goede ochtend en avond. Elke routine heeft 2 versies: kies de versie die bij je past, of zet hem in je planner."));
+  box.append(el("p", "intro", "Voorbeelden van een goede ochtend en avond. Elke routine heeft 2 versies: kies de versie die bij je past."));
   const ch = el("div", "chips");
   [["Ochtend", "🌅 Ochtend"], ["Avond", "🌙 Avond"], ["Wedstrijd", "⚽ Wedstrijddag"]].forEach(([k, lab]) => { const c = el("button", "chip", lab); c.type = "button"; c.setAttribute("aria-pressed", rtSoort === k); c.onclick = () => { rtSoort = k; renderRoutines(); }; ch.append(c); });
   box.append(ch);
   if (rtSoort === "Wedstrijd") { box.append(el("p", "intro", "Kies de routine die past bij hoe laat je speelt.")); ["Ochtend", "Avond"].forEach(k => { box.append(el("h2", "sub", k === "Ochtend" ? "De ochtend van de wedstrijd" : "De avond ervoor")); ROUTINES.filter(r => r.wedstrijd && r.soort === k).forEach(r => box.append(routineCard(r))); }); return; }
   ROUTINES.filter(r => r.soort === rtSoort).forEach(r => box.append(routineCard(r)));
 }
-$("#seg-week").onclick = () => plannerSeg("week"); $("#seg-voorbeeld").onclick = () => plannerSeg("voorbeeld");
+$("#seg-voorbeeld").onclick = () => plannerSeg("voorbeeld");
 
 // ---------- tabblad Extra ----------
 const EX_MAP = {
-  timer:["Timer en <em>wekker</em>", "Aftellen, intervaltraining of een stopwatch."],
   doen:["Wat kan ik <em>doen</em>?", "Beantwoord 7 vragen en krijg 3 ideeën die passen bij jouw tijd, plek, spullen en doel."],
   adem:["Rustig <em>ademen</em>", "Volg de cirkel. Goed tegen zenuwen voor een wedstrijd of toets, en om in slaap te vallen."]
 };
-let exNu = "timer";
+let exNu = "doen";
 function exSeg(which) {
   exNu = which;
   Object.keys(EX_MAP).forEach(k => { $("#ex-seg-" + k).setAttribute("aria-pressed", k === which); $("#ex-" + k).hidden = k !== which; });
@@ -3404,13 +3391,13 @@ function show(v) {
   if (!document.getElementById("v-" + v)) v = "start";
   document.querySelectorAll(".view[id^='v-']").forEach(s => s.hidden = s.id !== "v-" + v);
   document.querySelectorAll(".tab").forEach(t => t.setAttribute("aria-selected", t.dataset.v === v));
-  if (v === "planner") renderPlanner();
+  if (v === "planner") plannerSeg(plNu);
   if (v === "opslag") renderOpslag();
   if (v === "extra") exSeg(exNu); else ademStop();
   window.scrollTo(0, 0);
 }
 document.querySelectorAll(".tab").forEach(t => t.onclick = () => { history.replaceState(null, "", "#" + t.dataset.v); show(t.dataset.v); });
-renderStart(); renderMijnDag(); renderWedstrijd(); renderStartTimer(); renderWatDoen();
+renderStart(); renderMijnDag(); renderWedstrijd(); renderWatDoen();
 renderPlanner();
 show((location.hash || "").slice(1) || "start");
 </script>

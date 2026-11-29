@@ -209,19 +209,19 @@ const CHALLENGES = [
 
 // ---------- Grote habits (voor een hele week of langer) ----------
 const BIG_HABITS = [
-  {title:"3 keer per week thuistraining", text:"Met drie korte trainingen per week word je merkbaar sterker en sneller.", how:"Kies 4 oefeningen uit Thuis, doe elk 3 rondes en zet maandag, woensdag en vrijdag in je planner."},
+  {title:"3 keer per week thuistraining", text:"Met drie korte trainingen per week word je merkbaar sterker en sneller.", how:"Kies 4 oefeningen uit Thuis, doe elk 3 rondes en zet maandag, woensdag en vrijdag in je agenda."},
   {title:"Elke dag een uur bewegen", text:"Een uur per dag bewegen is wat kinderen en tieners nodig hebben om fit te blijven.", how:"Tel alles bij elkaar: fietsen naar school, buiten spelen, training. Haal je vandaag 60 minuten?"},
-  {title:"Elke dag 15 minuten balvaardigheid", text:"Topspelers zijn zo goed omdat ze bijna elke dag met de bal bezig zijn.", how:"Kies elke dag één oefening uit Voetbal en doe hem 15 minuten. Zet het in je planner."},
-  {title:"Een week zonder frisdrank", text:"Na een week merk je dat je minder zin hebt in zoet en meer energie houdt.", how:"Drink 7 dagen alleen water, thee of melk. Zet elke dag een vinkje in je planner."},
+  {title:"Elke dag 15 minuten balvaardigheid", text:"Topspelers zijn zo goed omdat ze bijna elke dag met de bal bezig zijn.", how:"Kies elke dag één oefening uit Voetbal en doe hem 15 minuten. Zet het in je agenda."},
+  {title:"Een week zonder frisdrank", text:"Na een week merk je dat je minder zin hebt in zoet en meer energie houdt.", how:"Drink 7 dagen alleen water, thee of melk. Zet het elke dag bij je taken van vandaag en vink het af."},
   {title:"Een week op vaste tijd naar bed", text:"Elke dag op dezelfde tijd slapen geeft je lichaam een vast ritme en meer energie.", how:"Kies een bedtijd en houd die 7 dagen vol, ook in het weekend."},
-  {title:"2 keer per week rennen", text:"Hardlopen bouwt je conditie op, zodat je in de tweede helft nog net zo fit bent.", how:"Ren 15 minuten rustig met af en toe een sprintje van 10 seconden. Zet twee dagen in je planner."},
+  {title:"2 keer per week rennen", text:"Hardlopen bouwt je conditie op, zodat je in de tweede helft nog net zo fit bent.", how:"Ren 15 minuten rustig met af en toe een sprintje van 10 seconden. Zet twee dagen in je agenda."},
   {title:"Elke week een nieuwe voetbaltruc", text:"Een nieuwe beweging leren maakt je creatiever en lastiger te verdedigen.", how:"Kies op maandag een truc, oefen hem elke dag 10 minuten en laat hem zondag aan iemand zien."},
   {title:"30 dagen hooghouden", text:"Na een maand elke dag oefenen ben je verrast hoeveel beter je bent geworden.", how:"Houd 30 dagen lang elke dag 5 minuten hoog en schrijf je record op."},
   {title:"Elke ochtend 10 minuten mobiliteit", text:"Soepele spieren en gewrichten helpen tegen blessures.", how:"Doe elke ochtend 3 rekoefeningen uit Herstel, elk een minuut."},
-  {title:"Groente bij lunch én avondeten", text:"Twee keer per dag groente geeft je lichaam alle vitamines die het nodig heeft.", how:"Houd het een week vol en zet het als vinkje in je planner."},
-  {title:"Eén schermvrije avond per week", text:"Een avond zonder scherm geeft rust in je hoofd en je slaapt beter.", how:"Kies een vaste avond, zet hem in je planner en doe iets anders: buiten spelen, een spel of lezen."},
+  {title:"Groente bij lunch én avondeten", text:"Twee keer per dag groente geeft je lichaam alle vitamines die het nodig heeft.", how:"Houd het een week vol en zet het elke dag bij je taken van vandaag."},
+  {title:"Eén schermvrije avond per week", text:"Een avond zonder scherm geeft rust in je hoofd en je slaapt beter.", how:"Kies een vaste avond, zet hem in je agenda en doe iets anders: buiten spelen, een spel of lezen."},
   {title:"Na elke training rekken", text:"Rekken na het sporten helpt je spieren herstellen.", how:"Doe na elke training of wedstrijd 5 minuten rekoefeningen uit Herstel."},
-  {title:"Elke zondag je week plannen", text:"Als je je week plant, vergeet je minder en train je slimmer.", how:"Zet op zondag je trainingen, rustdagen en habits in de planner."},
+  {title:"Elke zondag je week plannen", text:"Als je je week plant, vergeet je minder en train je slimmer.", how:"Zet op zondag je trainingen, rustdagen en habits in de agenda."},
   {title:"Elke dag 6 glazen water", text:"Genoeg drinken houdt je scherp op school en op het veld.", how:"Zet een streepje per glas en probeer het een hele week elke dag te halen."},
   {title:"Een rustdag per week", text:"Spieren worden sterker in de rust, niet tijdens het trainen.", how:"Plan één dag in de week zonder zware training. Wandelen of rustig fietsen mag."}
 ].map(h => ({...h, size:"groot"}));
@@ -272,7 +272,7 @@ const RECOVERY = [
 
 // ---------- Herstel: tips ----------
 const RECOVERY_TIPS = [
-  {title:"Plan een rustdag", text:"Je spieren worden sterker in de rust na een training.", how:"Zet één dag in je planner zonder zware training. Wandelen of rustig fietsen mag."},
+  {title:"Plan een rustdag", text:"Je spieren worden sterker in de rust na een training.", how:"Zet één dag in je agenda zonder zware training. Wandelen of rustig fietsen mag."},
   {title:"Extra slaap na een wedstrijd", text:"In je slaap herstelt je lichaam het meest.", how:"Ga na een wedstrijd of zware training een half uur eerder naar bed."},
   {title:"Eten binnen een uur", text:"Na het sporten hebben je spieren bouwstoffen nodig.", how:"Eet binnen een uur na training iets met eiwit, zoals yoghurt, melk, een ei of een boterham met kaas."},
   {title:"Bijvullen met water", text:"Na het sporten ben je vocht kwijt door zweten.", how:"Drink na de training minstens twee glazen water."},
@@ -662,7 +662,7 @@ IQ_LESSONS.push(
    fig:{goalLeft:true, me:[60,50], foes:[[80,46]], ball:[90,48]}},
   {title:"Sneller zijn zonder bal", text:"De bal gaat sneller dan jij. Laat de bal het werk doen met snelle passes in plaats van alles zelf te dribbelen.", how:"Speel in een partijtje vaker in één of twee keer raken.",
    fig:{me:[40,50], mates:[[80,30],[120,55]], foes:[[70,55],[100,40]], ball:[48,50], paths:[{d:"M48 48 L74 34",t:"ball"},{d:"M86 34 L114 52",t:"ball"}]}},
-  {title:"Een plan voor de wedstrijd", text:"Bedenk voor een wedstrijd één ding waar je op let, bijvoorbeeld 'elke keer scannen'. Eén doel werkt beter dan tien.", how:"Schrijf voor je volgende wedstrijd één doel op en zet het in je planner.",
+  {title:"Een plan voor de wedstrijd", text:"Bedenk voor een wedstrijd één ding waar je op let, bijvoorbeeld 'elke keer scannen'. Eén doel werkt beter dan tien.", how:"Schrijf voor je volgende wedstrijd één doel op en zet het in je agenda.",
    fig:{mates:[[40,30],[40,70],[80,25],[80,50],[80,75],[120,40]], me:[120,60], talk:true}}
 );
 

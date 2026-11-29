@@ -86,7 +86,7 @@ TEGENSLAG.push(
 );
 FOCUS_TIPS.push(
   FT("Klaar voor de bal, altijd", "Wie altijd klaar staat, is nooit te laat.", "Sta op je voorvoeten, licht gebogen.", "Wedstrijd"),
-  FT("Plan je extra training", "Wat je plant, gebeurt vaker.", "Zet je extra training in je planner.", "Thuis"),
+  FT("Plan je extra training", "Wat je plant, gebeurt vaker.", "Zet je extra training in je agenda.", "Thuis"),
   FT("Een vaste plek voor je spullen", "Dan zoek je nooit en ben je nooit te laat.", "Leg je voetbalspullen altijd op dezelfde plek.", "Thuis"),
   FT("Let op de scheidsrechter", "Weet wanneer hij fluit, dan speel je slimmer.", "Kijk in de eerste minuten hoe streng hij is.", "Wedstrijd"),
   FT("Eén blik op je doel", "Een kort moment om je doel te herinneren helpt.", "Kijk in de rust naar je focuswoord.", "Wedstrijd"),
@@ -169,7 +169,7 @@ UITDAGINGEN.push(
   U("vroeg", "🌅", "30 dagen vroeg op", "Een vaste ochtend geeft je dag ritme.",
     (n, r) => "Sta op je vaste tijd op en doe meteen: glas water, bed opmaken en " + r(5 + n / 3) + " squats."),
   U("routine", "🔁", "30 dagen routines", "Elke dag je ochtend- en avondroutine.",
-    (n, r) => "Doe vandaag je hele ochtendroutine én avondroutine uit de planner." + (n > 10 ? " Plus " + r(2) + " lichte habits extra." : "")),
+    (n, r) => "Doe vandaag je hele ochtendroutine én avondroutine uit Routines." + (n > 10 ? " Plus " + r(2) + " lichte habits extra." : "")),
   U("recept", "🍳", "30 dagen zelf koken", "Leren koken en gezond eten.",
     (n, r) => rust30(n) ? "Rustdag: help met afruimen en afwassen." : "Maak of help mee met " + (r(1) > 1 ? r(1) + " recepten" : "1 recept") + " uit Gezond → Recepten."),
   U("lichte", "🪶", "30 dagen kleine habits", "Elke dag een paar habits die bijna niets kosten.",

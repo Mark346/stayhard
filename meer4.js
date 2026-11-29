@@ -101,7 +101,7 @@ TIPS.push(
   HB("Telefoon weg bij huiswerk", "Zonder telefoon ben je sneller klaar.", "Leg je telefoon in een andere kamer tijdens je huiswerk."),
   HB("Huiswerk voor het sporten", "Als je huiswerk af is, kun je ontspannen trainen.", "Maak je huiswerk op trainingsdagen meteen na school."),
   HB("Een pauze buiten", "Frisse lucht helpt je beter na te denken.", "Ga tijdens je huiswerk 5 minuten naar buiten."),
-  HB("Plannen voor morgen", "Wie weet wat er komt, slaapt rustiger.", "Kijk 's avonds even in je planner wat je morgen doet."),
+  HB("Plannen voor morgen", "Wie weet wat er komt, slaapt rustiger.", "Kijk 's avonds even in je agenda wat je morgen doet."),
   HB("Tas checken met een lijstje", "Met een lijstje vergeet je niets.", "Check je tas: schoenen, scheenbeschermers, bidon, handdoek."),
   HB("Schoenen laten drogen", "Natte schoenen gaan stinken en slijten.", "Stop krantenpapier in je natte voetbalschoenen."),
   HB("Sokken goed omhoog", "Goed zittende sokken en scheenbeschermers voorkomen blaren.", "Trek je sokken strak en zet je scheenbeschermers goed."),
