@@ -1268,7 +1268,6 @@ function zoekPool() {
   add("⚽ Voetbaloefeningen", DRILLS, T, x => J(x.text, (x.steps || []).join(" ")), x => drillCard(x, false));
   add("✨ Trucjes", TRICKS, T, x => J(x.tip, (x.steps || []).join(" ")), x => trickCard(x, false));
   add("💪 Thuis en kracht", THUIS_ALL, T, x => J(x.target, x.text), x => exerciseCard(x, false, x.kracht ? "Kracht" : "Thuis"));
-  add("🏋️ Voorbeeldtrainingen", typeof TRAININGEN !== "undefined" ? TRAININGEN : [], T, x => J(x.zone, x.waarom, x.oefeningen.map(o => o[0]).join(" ")), x => trainingCard(x));
   add("🧘 Rekken en herstel", RECOVERY, T, x => J(x.target, x.text), x => exerciseCard(x, false, "Herstel"));
   add("🧘 Strekroutines", typeof STREK_ROUTINES !== "undefined" ? STREK_ROUTINES : [], T, x => J(x.wanneer, x.tip, x.stappen.map(o => o[0]).join(" ")), x => strekCard(x));
   add("🛡️ Blessures voorkomen", typeof PREVENTIE !== "undefined" ? PREVENTIE : [], T, x => J(x.deel, x.waarom, x.doe), x => preventieCard(x, "•"));
@@ -2291,17 +2290,7 @@ let krZone = "Onderlichaam";
 function renderKracht() {
   const box = $("#kracht"); box.textContent = "";
   box.append(el("h2", "sub", "Kracht voor voetballers"), el("p", "intro", "Oefeningen met je eigen gewicht die je sterker, sneller en blessurevrijer maken op het veld. Rustig tempo en goede techniek gaan voor zwaar. Doe 2 tot 3 keer per week kracht, niet op de dag voor een wedstrijd."));
-  // schema van vandaag: 2 benen, 1 buik, 1 romp/balans, 1 sprong
-  const byCat = c => shuffle(KRACHT.filter(x => krCat(x) === c), 7 + c.length);
-  const pick = (c, k) => { const l = byCat(c); return l.length ? l[(REL + k) % l.length] : null; };
-  const plan = [pick("Benen", 0), pick("Benen", 3), pick("Buik", 0), pick(REL % 2 ? "Romp en rug" : "Balans en enkels", 0), pick("Sprongen", 0)].filter(Boolean);
-  const card = el("article", "card"), cb = el("div", "body");
-  const ol = el("ol"); plan.forEach(x => ol.append(el("li", null, x.title + " – " + x.reps)));
-  cb.append(el("div", "eyebrow", "Krachtschema van vandaag · ± 25 minuten"), el("p", null, "Warm 5 minuten op (joggen, armen zwaaien, squats zonder sprong). Doe dan deze 5 oefeningen achter elkaar, 3 rondes, 1 minuut rust tussen de rondes."), ol);
-  const act = el("div", "actions"); act.append(planBtn({kind:"Kracht", title:"Krachtschema: " + plan.map(x => x.title).join(", "), meta:"± 25 min"})); cb.append(act);
-  card.append(cb); box.append(card);
   box.append(zoneChips(KRACHT, krZone, z => { krZone = z; renderKracht(); }));
-  voorbeeldTrainingen(box, krZone);
   const list = el("div", "view"); list.style.gap = "12px"; box.append(list);
   rotatedList(list, KRACHT.filter(x => zoneOf(x) === krZone), 6, 41 + krZone.length, (x, f) => exerciseCard(x, f, "Kracht"), "krachtoefeningen voor je " + krZone.toLowerCase());
 }
