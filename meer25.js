@@ -46,7 +46,7 @@ TEGENSLAG.push(
 );
 FOCUS_TIPS.push(
   FT("De intervaltimer", "Met een intervaltimer train je geconcentreerd.", "Gebruik de intervaltimer bij Extra bij krachttraining.", "Thuis"),
-  FT("Even niks doen", "Verveling kan ook rust zijn.", "Gebruik de 'Wat kan ik doen?'-knop als je echt iets wilt doen.", "Thuis"),
+  FT("Even niks doen", "Verveling kan ook rust zijn.", "Wil je toch iets doen? Kies een losse oefening bij Thuis.", "Thuis"),
   FT("Morgen voorbereiden", "Wie morgen voorbereidt, slaapt rustiger.", "Zet je taken voor morgen klaar op Start.", "Thuis")
 );
 LEIDER.push(
@@ -63,10 +63,10 @@ BOEKEN.push(
 );
 PREVENTIE.push(
   PV("⏱️", "#E2541B", "Interval met rust", "Hele lichaam", "Rust tussen inspanningen voorkomt overbelasting.", "Gebruik de intervaltimer en neem de rust echt.", "Bij elke training", ""),
-  PV("🧘", "#0891B2", "Rustig bij verveling", "Hoofd", "Even niks doen is ook herstel.", "Kies bij 'Wat kan ik doen?' voor 'Rustig'.", "Als je moe bent", "")
+  PV("🧘", "#0891B2", "Rustig bij verveling", "Hoofd", "Even niks doen is ook herstel.", "Doe 10 minuten rustig rekken of ademen bij Extra.", "Als je moe bent", "")
 );
 TIPS.push(
-  LH("Een idee als je je verveelt", "Verveling? Probeer iets nieuws.", "Tik op 'Wat doen?' bij Extra.", "hoofd"),
+  LH("Een idee als je je verveelt", "Verveling? Probeer iets nieuws.", "Kies een oefening bij Thuis of Voetbal die je nog nooit hebt gedaan.", "hoofd"),
   LH("De timer voor huiswerk", "Met een timer werk je geconcentreerder.", "Zet 25 minuten en ga aan de slag.", "hoofd"),
   LH("Taken voor morgen klaarzetten", "Een rustige start van morgen.", "Zet er 's avonds alvast een paar klaar.", "hoofd")
 );

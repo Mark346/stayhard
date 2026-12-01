@@ -182,3 +182,7 @@ Bovenaan Start schrijf je elke dag je taken op. Afgevinkte taken geven punten (k
 - Extra: de timer is weg. Extra heeft nu "Wat doen?" en "Ademen".
 - De weekplanner is weg, net als alle "+ Planner"-knoppen. Het tabblad heet nu **Routines** en heeft Routines en Voorbeelddag.
 - Tips die naar de planner verwezen, zeggen nu "agenda" of "taken van vandaag".
+
+## Update 1 december 2026
+- Extra: "Wat doen?" is weg. Extra heeft nu alleen Ademen.
+- Thuis → Training: geen voorbeeldtrainingen (sessies) meer, alleen losse oefeningen.

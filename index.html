@@ -687,7 +687,7 @@ html.nacht .ws-glas.vol{background:#1E3A5F;border-color:#2563EB}
     <header>
       <div class="eyebrow">Thuis trainen</div>
       <h1>Sterk worden <em>zonder sportschool</em></h1>
-      <p class="intro">Geen spullen nodig. Kies er 4 en doe ze achter elkaar, dan heb je een complete training. Na het trainen: herstel.</p>
+      <p class="intro">Losse oefeningen, geen spullen nodig. Na het trainen: herstel.</p>
     </header>
     <div class="seg seg3" role="group" aria-label="Kies"><button type="button" id="seg-train" aria-pressed="true">Training</button><button type="button" id="seg-kracht" aria-pressed="false">Kracht</button><button type="button" id="seg-rest" aria-pressed="false">Herstel</button></div>
     <div id="exercises" class="view"></div>
@@ -726,12 +726,10 @@ html.nacht .ws-glas.vol{background:#1E3A5F;border-color:#2563EB}
   <section class="view" id="v-extra" hidden>
     <header>
       <div class="eyebrow">Extra</div>
-      <h1 id="ex-title">Wat kan ik <em>doen</em>?</h1>
-      <p class="intro" id="ex-intro">Beantwoord 7 vragen en krijg 3 ideeën die passen bij jouw tijd, plek, spullen en doel.</p>
+      <h1 id="ex-title">Rustig <em>ademen</em></h1>
+      <p class="intro" id="ex-intro">Volg de cirkel. Goed tegen zenuwen voor een wedstrijd of toets, en om in slaap te vallen.</p>
     </header>
-    <div class="seg" role="group" aria-label="Kies"><button type="button" id="ex-seg-doen" aria-pressed="true">Wat doen?</button><button type="button" id="ex-seg-adem" aria-pressed="false">Ademen</button></div>
-    <div id="ex-doen" class="view"><div id="watdoen"></div></div>
-    <div id="ex-adem" class="view" hidden></div>
+    <div id="ex-adem" class="view"></div>
   </section>
 
   <section class="view" id="v-planner" hidden>
@@ -2236,7 +2234,6 @@ function voorbeeldTrainingen(box, zone) {
 function renderThuis() {
   const box = $("#exercises"); box.textContent = "";
   box.append(zoneChips(THUIS_ALL, thuisZone, z => { thuisZone = z; renderThuis(); }));
-  voorbeeldTrainingen(box, thuisZone);
   const list = el("div", "view"); list.style.gap = "12px"; box.append(list);
   rotatedList(list, THUIS_ALL.filter(x => zoneOf(x) === thuisZone), 6, 2 + thuisZone.length, (x, f) => exerciseCard(x, f, "Thuis"), "oefeningen voor je " + thuisZone.toLowerCase());
 }
@@ -3330,17 +3327,16 @@ $("#seg-voorbeeld").onclick = () => plannerSeg("voorbeeld");
 
 // ---------- tabblad Extra ----------
 const EX_MAP = {
-  doen:["Wat kan ik <em>doen</em>?", "Beantwoord 7 vragen en krijg 3 ideeën die passen bij jouw tijd, plek, spullen en doel."],
   adem:["Rustig <em>ademen</em>", "Volg de cirkel. Goed tegen zenuwen voor een wedstrijd of toets, en om in slaap te vallen."]
 };
-let exNu = "doen";
+let exNu = "adem";
 function exSeg(which) {
   exNu = which;
-  Object.keys(EX_MAP).forEach(k => { $("#ex-seg-" + k).setAttribute("aria-pressed", k === which); $("#ex-" + k).hidden = k !== which; });
+  Object.keys(EX_MAP).forEach(k => { const s = $("#ex-seg-" + k); if (s) s.setAttribute("aria-pressed", k === which); $("#ex-" + k).hidden = k !== which; });
   $("#ex-title").innerHTML = EX_MAP[which][0]; $("#ex-intro").textContent = EX_MAP[which][1];
   if (which === "adem") renderAdem(); else ademStop();
 }
-Object.keys(EX_MAP).forEach(k => $("#ex-seg-" + k).onclick = () => exSeg(k));
+Object.keys(EX_MAP).forEach(k => { const s = $("#ex-seg-" + k); if (s) s.onclick = () => exSeg(k); });
 
 // ----- ademhalingsoefening -----
 const ADEM = [
@@ -3397,7 +3393,7 @@ function show(v) {
   window.scrollTo(0, 0);
 }
 document.querySelectorAll(".tab").forEach(t => t.onclick = () => { history.replaceState(null, "", "#" + t.dataset.v); show(t.dataset.v); });
-renderStart(); renderMijnDag(); renderWedstrijd(); renderWatDoen();
+renderStart(); renderMijnDag(); renderWedstrijd();
 renderPlanner();
 show((location.hash || "").slice(1) || "start");
 </script>
