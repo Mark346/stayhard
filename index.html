@@ -687,7 +687,7 @@ html.nacht .ws-glas.vol{background:#1E3A5F;border-color:#2563EB}
     <header>
       <div class="eyebrow">Thuis trainen</div>
       <h1>Sterk worden <em>zonder sportschool</em></h1>
-      <p class="intro">Losse oefeningen, geen spullen nodig. Na het trainen: herstel.</p>
+      <p class="intro">Losse oefeningen voor elk deel van je lichaam. Na het trainen: herstel.</p>
     </header>
     <div class="seg seg3" role="group" aria-label="Kies"><button type="button" id="seg-train" aria-pressed="true">Training</button><button type="button" id="seg-kracht" aria-pressed="false">Kracht</button><button type="button" id="seg-rest" aria-pressed="false">Herstel</button></div>
     <div id="exercises" class="view"></div>
@@ -2231,11 +2231,36 @@ function voorbeeldTrainingen(box, zone) {
   const w = el("div", "view"); w.style.gap = "10px"; l.forEach(t => w.append(trainingCard(t))); box.append(w);
   box.append(el("h2", "sub", "Losse oefeningen"));
 }
+// de oefeningen uit de voorbeeldtrainingen, als losse oefeningen
+function losseOefeningen(zone) {
+  if (typeof TRAININGEN === "undefined") return [];
+  const seen = new Set(), out = [];
+  TRAININGEN.filter(t => t.zone === zone).forEach(t => t.oefeningen.forEach(([naam, hoeveel]) => {
+    if (seen.has(naam)) return; const x = THUIS_ALL.find(e => e.title === naam); if (!x) return;
+    seen.add(naam); out.push([x, hoeveel]);
+  }));
+  return out;
+}
 function renderThuis() {
   const box = $("#exercises"); box.textContent = "";
   box.append(zoneChips(THUIS_ALL, thuisZone, z => { thuisZone = z; renderThuis(); }));
+  const los = losseOefeningen(thuisZone);
+  if (los.length) {
+    box.append(el("h2", "sub", "Oefeningen voor je " + thuisZone.toLowerCase() + " (" + los.length + ")"), el("p", "intro", "Allemaal losse oefeningen. Tik op een oefening om te zien hoe hij gaat."));
+    const c = el("article", "card"), b = el("div", "body"), ol = el("ol", "vbt-list los-list");
+    los.forEach(([x, hoeveel]) => {
+      const li = el("li"), dd = el("details"), ss = el("summary"), th = el("span", "vbt-thumb"); th.append(exerciseFig(x));
+      const tx = el("span", "vbt-txt"); tx.append(el("b", null, x.title), el("span", null, hoeveel), el("small", null, "Tik voor uitleg"));
+      ss.append(th, tx); dd.append(ss);
+      dd.addEventListener("toggle", () => { if (dd.open && !dd.dataset.done) { dd.dataset.done = 1; dd.append(exerciseCard(x, false, "Thuis")); } });
+      li.append(dd); ol.append(li);
+    });
+    b.append(ol); c.append(b); box.append(c);
+    box.append(el("h2", "sub", "Nog meer oefeningen"));
+  }
+  const gehad = new Set(los.map(([x]) => x.title));
   const list = el("div", "view"); list.style.gap = "12px"; box.append(list);
-  rotatedList(list, THUIS_ALL.filter(x => zoneOf(x) === thuisZone), 6, 2 + thuisZone.length, (x, f) => exerciseCard(x, f, "Thuis"), "oefeningen voor je " + thuisZone.toLowerCase());
+  rotatedList(list, THUIS_ALL.filter(x => zoneOf(x) === thuisZone && !gehad.has(x.title)), 6, 2 + thuisZone.length, (x, f) => exerciseCard(x, f, "Thuis"), "oefeningen voor je " + thuisZone.toLowerCase());
 }
 renderThuis();
 function renderRecovery() {

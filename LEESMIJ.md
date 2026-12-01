@@ -186,3 +186,4 @@ Bovenaan Start schrijf je elke dag je taken op. Afgevinkte taken geven punten (k
 ## Update 1 december 2026
 - Extra: "Wat doen?" is weg. Extra heeft nu alleen Ademen.
 - Thuis → Training: geen voorbeeldtrainingen (sessies) meer, alleen losse oefeningen.
+- Thuis → Training: alle oefeningen uit de oude sessies staan nu als losse oefeningen per lichaamsdeel (46 onderlichaam, 42 middenlichaam, 52 bovenlichaam). Tik op een oefening voor uitleg. Daaronder staan nog 6 andere oefeningen die elke dag wisselen.
