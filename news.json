@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-12T20:37+01:00",
+ "updated": "2026-12-13T20:02+01:00",
  "items": [
+  {
+   "cat": "voetbal",
+   "title": "Van Bronckhorst ergert zich aan Valente: 'Schandalig, neem ik hem erg kwalijk'",
+   "text": "Feyenoord kreeg zondagmiddag opnieuw een dreun te verwerken. Nadat er al tien wedstrijden in alle competities niet was gewonnen, ging het op bezoek bij FC Groningen ook…",
+   "url": "https://nos.nl/l/2643700",
+   "source": "NOS"
+  },
   {
    "cat": "voetbal",
    "title": "'PSV verhoogt bod op De Bruyne, toptransfer lijkt dichtbij'",
@@ -23,24 +30,17 @@
    "source": "NOS"
   },
   {
-   "cat": "voetbal",
-   "title": "Voetbalsters Bayern München pakken Duits record af van Bayern-mannen",
-   "text": "Het voetbalsters van Bayern München hebben een record van de mannenploeg verbroken en zijn nu het Duitse team met de langste ongeslagen reeks in de nationale competitie.…",
-   "url": "https://nos.nl/l/2643432",
-   "source": "NOS"
-  },
-  {
-   "cat": "fitness",
-   "title": "EU wijst voorstel IOC af: 'Geen Russische vlag op Europese bodem'",
-   "text": "Een Russische vlag op een Europese sporttribune: dat beeld wil de EU niet meer zien. De EU-lidstaten hebben vrijdagavond een nieuw sanctiepakket tegen Rusland…",
-   "url": "https://nos.nl/l/2643464",
+   "cat": "gezondheid",
+   "title": "Oud-PvdA-politicus Aad Kosto overleden, ontkwam in 1991 aan bomaanslag",
+   "text": "Voormalig PvdA-staatssecretaris Aad Kosto is vanochtend op 88-jarige leeftijd overleden, na een kort ziekbed.",
+   "url": "https://nos.nl/l/2643645",
    "source": "NOS"
   },
   {
    "cat": "gezondheid",
-   "title": "Drie gewonden bij aanrijding parkeergarage Utrecht",
-   "text": "Bij een aanrijding bij parkeergarage Vaartsche Rijn in Utrecht zijn vanochtend drie mensen gewond geraakt. Twee van hen moesten naar het ziekenhuis.",
-   "url": "https://nos.nl/l/2643484",
+   "title": "Twee doden bij dancefestival Sydney, drie andere bezoekers naar ziekenhuis",
+   "text": "Bij een dancefestival in Sydney zijn dit weekend twee doden gevallen. Drie andere bezoekers van EPIK raakten ook onwel en moesten in het ziekenhuis worden opgenomen.",
+   "url": "https://nos.nl/l/2643612",
    "source": "NOS"
   },
   {
@@ -49,13 +49,6 @@
    "text": "Er zijn grote zorgen bij ouders van kinderen die dagelijks verpleegkundige zorg nodig hebben.",
    "url": "https://nos.nl/l/2643442",
    "source": "NOS"
-  },
-  {
-   "cat": "gezondheid",
-   "title": "Enzo Knol in het ziekenhuis na val tijdens snowboarden",
-   "text": "YouTuber Enzo Knol ligt in het ziekenhuis. Hij was op wintersport en is hard gevallen tijdens het snowboarden. Het ongeluk gebeurde in Oostenrijk.",
-   "url": "https://jeugdjournaal.nl/l/2643366",
-   "source": "NOS Jeugdjournaal"
   }
  ]
 }
