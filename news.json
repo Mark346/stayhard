@@ -1,6 +1,20 @@
 {
- "updated": "2026-12-23T12:26+01:00",
+ "updated": "2026-12-24T12:27+01:00",
  "items": [
+  {
+   "cat": "voetbal",
+   "title": "De toekomst van Oranje: twintig grote talenten in het mannenvoetbal anno 2026",
+   "text": "Van vorige lijsten maakten Crysencio Summerville, Kees Smit, Ruben van Bommel en Gjivai Zechiël dit jaar hun debuut voor het Nederlands elftal.",
+   "url": "https://nos.nl/l/2645197",
+   "source": "NOS"
+  },
+  {
+   "cat": "voetbal",
+   "title": "Brobbey met nieuwe hamstringblessure maand uitgeschakeld",
+   "text": "Brian Brobbey staat vermoedelijk een maand aan de kant met een hamstringblessure, zo maakte Sunderland-coach Régis Le Bris woensdag bekend.",
+   "url": "https://nos.nl/l/2645139",
+   "source": "NOS"
+  },
   {
    "cat": "voetbal",
    "title": "Oud-voetballer Quincy Promes in hoger beroep veroordeeld tot 8 jaar cel",
@@ -16,46 +30,46 @@
    "source": "NOS"
   },
   {
-   "cat": "voetbal",
+   "cat": "fitness",
+   "title": "Een recordaantal hacks in 2026: 'Met behulp van AI'",
+   "text": "Het is de laatste tijd opvallend vaak in het nieuws: bedrijven en organisaties die gehackt worden. En je merkt het zelf ook misschien.",
+   "url": "https://jeugdjournaal.nl/l/2645158",
+   "source": "NOS Jeugdjournaal"
+  },
+  {
+   "cat": "fitness",
+   "title": "Rijpma-de Jong verkiest NK sprint boven allround: 'Wil meer snelheid ontwikkelen'",
+   "text": "Antoinette Rijpma-de Jong ziet komend weekend af van deelname aan de NK allround. De olympisch kampioene op de 1.500 meter neemt in plaats daarvan deel aan het…",
+   "url": "https://nos.nl/l/2645134",
+   "source": "NOS"
+  },
+  {
+   "cat": "fitness",
    "title": "NEC moet op zoek naar nieuwe hoofdtrainer, Schreuder op weg naar VS",
    "text": "NEC is de zoektocht naar een nieuwe hoofdtrainer gestart. De club gaat ervan uit dat Dick Schreuder naar Sporting Kansas City vertrekt.",
    "url": "https://nos.nl/l/2645104",
    "source": "NOS"
   },
   {
-   "cat": "voetbal",
-   "title": "De toekomst van Oranje: twintig grote talenten in het vrouwenvoetbal anno 2026",
-   "text": "De Oranjevrouwen maken zich op voor een belangrijk jaar: op het WK in Brazilië willen ze komende zomer laten zien terug te zijn in de wereldtop.",
-   "url": "https://nos.nl/l/2645082",
-   "source": "NOS"
-  },
-  {
-   "cat": "fitness",
-   "title": "Las Vegas krijgt NBA-team, kwartet Amerikaanse sporten in 'Sin City' compleet",
-   "text": "Het NBA-bestuur heeft ermee ingestemd dat Las Vegas een ploeg in de grootste Amerikaanse basketbalcompetitie krijgt.",
-   "url": "https://nos.nl/l/2645073",
-   "source": "NOS"
-  },
-  {
    "cat": "gezondheid",
-   "title": "Appelgooier gooit appels naar varkens",
-   "text": "Een boer in het Brabantse Wintelre heeft iets origineels bedacht: een appelgooier. Het apparaat gooit appels naar zijn varkens en die zijn daar hartstikke blij mee.…",
-   "url": "https://jeugdjournaal.nl/l/2645106",
+   "title": "Sneeuwstorm VS zorgt voor overlast tijdens kerstvakantie",
+   "text": "In delen van de Verenigde Staten ligt er een dikke laag sneeuw. Leuk voor kinderen die sneeuwpoppen willen bouwen, maar niet zo handig als je naar een kerstdiner moet…",
+   "url": "https://jeugdjournaal.nl/l/2645221",
    "source": "NOS Jeugdjournaal"
   },
   {
    "cat": "gezondheid",
-   "title": "Zorgen over de nieuwe AI-assistent in WhatsApp: 'Klein beetje eng'",
-   "text": "Misschien heb je het al voorbij zien komen: sinds deze maand is er een nieuw poppetje te zien in WhatsApp. Het is de AI-assistent met de naam Muse.",
-   "url": "https://jeugdjournaal.nl/l/2645025",
-   "source": "NOS Jeugdjournaal"
+   "title": "Ziekenhuizen Amsterdam en Groningen sluiten alsnog akkoord met zorgverzekeraars",
+   "text": "Vlak voor kerst hebben twee grote ziekenhuizen toch een contract gesloten met zorgverzekeraars over de vergoeding voor medische behandelingen.",
+   "url": "https://nos.nl/l/2645179",
+   "source": "NOS"
   },
   {
    "cat": "gezondheid",
-   "title": "22/12 in Nieuwsuur: Geen livestreams meer van snelwegen • Zorgen over veiligheid…",
-   "text": "Na waarschuwing AIVD geen livestreams meer van snelwegen Rijkswaterstaat stopt met live camerabeelden van de snelwegen.",
-   "url": "https://nos.nl/l/2645008",
-   "source": "NOS"
+   "title": "Nederland moet de zieke Ghaith uit Gaza toch naar Nederland halen",
+   "text": "De Nederlandse regering moet de zieke Ghaith toch naar Nederland halen voor een operatie. Dat heeft het gerechtshof in Den Haag besloten.",
+   "url": "https://jeugdjournaal.nl/l/2645160",
+   "source": "NOS Jeugdjournaal"
   }
  ]
 }
