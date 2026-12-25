@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-24T12:27+01:00",
+ "updated": "2026-12-25T12:29+01:00",
  "items": [
+  {
+   "cat": "voetbal",
+   "title": "'Dicki-taka' in de USA? 'Zwakke plekken MLS kunnen door Schreuder worden uitgebuit'",
+   "text": "Dick Schreuder gaat bij Sporting Kansas City in de Major League Soccer zijn American Dream verwezenlijken.",
+   "url": "https://nos.nl/l/2645281",
+   "source": "NOS"
+  },
   {
    "cat": "voetbal",
    "title": "De toekomst van Oranje: twintig grote talenten in het mannenvoetbal anno 2026",
@@ -16,24 +23,10 @@
    "source": "NOS"
   },
   {
-   "cat": "voetbal",
-   "title": "Oud-voetballer Quincy Promes in hoger beroep veroordeeld tot 8 jaar cel",
-   "text": "Oud-voetballer Quincy Promes is in hoger beroep veroordeeld tot 8 jaar cel voor zware mishandeling en zijn rol bij drugssmokkel. Dat oordeelt het hof in Amsterdam.",
-   "url": "https://nos.nl/l/2645108",
-   "source": "NOS"
-  },
-  {
-   "cat": "voetbal",
-   "title": "Vaessen leert bij psycholoog omgaan met onrecht: 'Club heeft me goed op m'n plek gezet'",
-   "text": "FC Groningen-doelman Etienne Vaessen is na verschillende incidenten en woede-uitbarstingen in het veld aan de slag gegaan met professionele hulp.",
-   "url": "https://nos.nl/l/2645105",
-   "source": "NOS"
-  },
-  {
    "cat": "fitness",
-   "title": "Een recordaantal hacks in 2026: 'Met behulp van AI'",
-   "text": "Het is de laatste tijd opvallend vaak in het nieuws: bedrijven en organisaties die gehackt worden. En je merkt het zelf ook misschien.",
-   "url": "https://jeugdjournaal.nl/l/2645158",
+   "title": "Record verbroken: 18,6 miljoen euro opgehaald met Serious Request",
+   "text": "De inzamelingsactie Serious Request heeft een recordbedrag van 18,6 miljoen euro opgebracht. De 10-jarige Jens mocht het bedrag bekendmaken.",
+   "url": "https://jeugdjournaal.nl/l/2645271",
    "source": "NOS Jeugdjournaal"
   },
   {
@@ -44,31 +37,24 @@
    "source": "NOS"
   },
   {
-   "cat": "fitness",
-   "title": "NEC moet op zoek naar nieuwe hoofdtrainer, Schreuder op weg naar VS",
-   "text": "NEC is de zoektocht naar een nieuwe hoofdtrainer gestart. De club gaat ervan uit dat Dick Schreuder naar Sporting Kansas City vertrekt.",
-   "url": "https://nos.nl/l/2645104",
+   "cat": "gezondheid",
+   "title": "Tot ver in de middag geen treinen Den Haag en Leiden na brand in stroomstation",
+   "text": "Een brand in een transformatorhuisje bij de verkeersleiding van ProRail in Den Haag zorgt voor grote problemen met het treinverkeer.",
+   "url": "https://nos.nl/l/2645305",
    "source": "NOS"
   },
   {
    "cat": "gezondheid",
-   "title": "Sneeuwstorm VS zorgt voor overlast tijdens kerstvakantie",
-   "text": "In delen van de Verenigde Staten ligt er een dikke laag sneeuw. Leuk voor kinderen die sneeuwpoppen willen bouwen, maar niet zo handig als je naar een kerstdiner moet…",
-   "url": "https://jeugdjournaal.nl/l/2645221",
-   "source": "NOS Jeugdjournaal"
-  },
-  {
-   "cat": "gezondheid",
-   "title": "Ziekenhuizen Amsterdam en Groningen sluiten alsnog akkoord met zorgverzekeraars",
-   "text": "Vlak voor kerst hebben twee grote ziekenhuizen toch een contract gesloten met zorgverzekeraars over de vergoeding voor medische behandelingen.",
-   "url": "https://nos.nl/l/2645179",
+   "title": "Gefrituurde kip, kerstbomen met stress en meer feitjes voor bij het kerstdiner",
+   "text": "Wat eten Japanners massaal tijdens de kerstdagen? En hoelang deed Mariah Carey erover om All I Want for Christmas Is You op papier te zetten?",
+   "url": "https://nos.nl/l/2645298",
    "source": "NOS"
   },
   {
    "cat": "gezondheid",
-   "title": "Nederland moet de zieke Ghaith uit Gaza toch naar Nederland halen",
-   "text": "De Nederlandse regering moet de zieke Ghaith toch naar Nederland halen voor een operatie. Dat heeft het gerechtshof in Den Haag besloten.",
-   "url": "https://jeugdjournaal.nl/l/2645160",
+   "title": "Moeder van ernstig zieke Ghaith blij dat hij naar Nederland mag voor operatie",
+   "text": "De 6-jarige Ghaith en zijn moeder zijn heel blij en opgelucht. De rechter heeft besloten dat Nederland de 6-jarige Ghaith uit Gaza moet helpen om naar Nederland te…",
+   "url": "https://jeugdjournaal.nl/l/2645254",
    "source": "NOS Jeugdjournaal"
   }
  ]
