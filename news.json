@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-25T12:29+01:00",
+ "updated": "2026-12-26T11:57+01:00",
  "items": [
+  {
+   "cat": "voetbal",
+   "title": "Pascal Jansen nieuwe hoofdtrainer van Feyenoord",
+   "text": "Feyenoord heeft in Pascal Jansen een nieuwe hoofdtrainer gevonden. De 53-jarige trainer heeft een contract getekend tot medio 2028.",
+   "url": "https://nos.nl/l/2645343",
+   "source": "NOS"
+  },
   {
    "cat": "voetbal",
    "title": "'Dicki-taka' in de USA? 'Zwakke plekken MLS kunnen door Schreuder worden uitgebuit'",
@@ -9,18 +16,11 @@
    "source": "NOS"
   },
   {
-   "cat": "voetbal",
-   "title": "De toekomst van Oranje: twintig grote talenten in het mannenvoetbal anno 2026",
-   "text": "Van vorige lijsten maakten Crysencio Summerville, Kees Smit, Ruben van Bommel en Gjivai Zechiël dit jaar hun debuut voor het Nederlands elftal.",
-   "url": "https://nos.nl/l/2645197",
-   "source": "NOS"
-  },
-  {
-   "cat": "voetbal",
-   "title": "Brobbey met nieuwe hamstringblessure maand uitgeschakeld",
-   "text": "Brian Brobbey staat vermoedelijk een maand aan de kant met een hamstringblessure, zo maakte Sunderland-coach Régis Le Bris woensdag bekend.",
-   "url": "https://nos.nl/l/2645139",
-   "source": "NOS"
+   "cat": "fitness",
+   "title": "Nieuwswekker: Gijzeling in tbs-kliniek + Hardlopen met kerst",
+   "text": "Goeiemorgen, en welkom op deze Tweede Kerstdag! Het eerste kerstcadeautje van de dag heb je vast binnen: deze Nieuwswekker!",
+   "url": "https://jeugdjournaal.nl/l/2645376",
+   "source": "NOS Jeugdjournaal"
   },
   {
    "cat": "fitness",
@@ -30,32 +30,25 @@
    "source": "NOS Jeugdjournaal"
   },
   {
-   "cat": "fitness",
-   "title": "Rijpma-de Jong verkiest NK sprint boven allround: 'Wil meer snelheid ontwikkelen'",
-   "text": "Antoinette Rijpma-de Jong ziet komend weekend af van deelname aan de NK allround. De olympisch kampioene op de 1.500 meter neemt in plaats daarvan deel aan het…",
-   "url": "https://nos.nl/l/2645134",
+   "cat": "gezondheid",
+   "title": "Kerstgroet verpleegkundigen uit Emmen is met miljoenen views hit op social media",
+   "text": "Een kerstboodschap van verpleegkundigen van zorginstelling Treant in Emmen is een grote hit op sociale media.",
+   "url": "https://nos.nl/l/2645395",
    "source": "NOS"
   },
   {
    "cat": "gezondheid",
-   "title": "Tot ver in de middag geen treinen Den Haag en Leiden na brand in stroomstation",
-   "text": "Een brand in een transformatorhuisje bij de verkeersleiding van ProRail in Den Haag zorgt voor grote problemen met het treinverkeer.",
-   "url": "https://nos.nl/l/2645305",
+   "title": "Vervangen door AI: hoogopgeleide techwerkers in Silicon Valley vinden geen baan",
+   "text": "AI zorgt voor nieuwe goudkoorts onder beleggers en durfkapitalisten binnen en ver buiten techstad San Francisco.",
+   "url": "https://nos.nl/l/2645394",
    "source": "NOS"
   },
   {
    "cat": "gezondheid",
-   "title": "Gefrituurde kip, kerstbomen met stress en meer feitjes voor bij het kerstdiner",
-   "text": "Wat eten Japanners massaal tijdens de kerstdagen? En hoelang deed Mariah Carey erover om All I Want for Christmas Is You op papier te zetten?",
-   "url": "https://nos.nl/l/2645298",
+   "title": "'Aantal jongeren dat hulp zoekt om te stoppen met vapen sterk gestegen'",
+   "text": "Een recordaantal jongeren van 12 tot en met 23 jaar probeert te stoppen met vapen. Dat schrijft RTL Nieuws op basis van cijfers van verschillende zorgorganisaties in…",
+   "url": "https://nos.nl/l/2645392",
    "source": "NOS"
-  },
-  {
-   "cat": "gezondheid",
-   "title": "Moeder van ernstig zieke Ghaith blij dat hij naar Nederland mag voor operatie",
-   "text": "De 6-jarige Ghaith en zijn moeder zijn heel blij en opgelucht. De rechter heeft besloten dat Nederland de 6-jarige Ghaith uit Gaza moet helpen om naar Nederland te…",
-   "url": "https://jeugdjournaal.nl/l/2645254",
-   "source": "NOS Jeugdjournaal"
   }
  ]
 }
