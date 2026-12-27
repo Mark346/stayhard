@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:57+01:00",
+ "updated": "2026-12-27T12:08+01:00",
  "items": [
   {
    "cat": "voetbal",
@@ -9,11 +9,18 @@
    "source": "NOS"
   },
   {
-   "cat": "voetbal",
-   "title": "'Dicki-taka' in de USA? 'Zwakke plekken MLS kunnen door Schreuder worden uitgebuit'",
-   "text": "Dick Schreuder gaat bij Sporting Kansas City in de Major League Soccer zijn American Dream verwezenlijken.",
-   "url": "https://nos.nl/l/2645281",
-   "source": "NOS"
+   "cat": "fitness",
+   "title": "Jeugdjournaal Eindejaarstour dag 1",
+   "text": "Hoe was jullie 2026? Dat willen we weten bij de Jeugdjournaal Eindejaarstour. Daarvoor fietst verslaggever Egbert vijf dagen dwars door Nederland.",
+   "url": "https://jeugdjournaal.nl/l/2645461",
+   "source": "NOS Jeugdjournaal"
+  },
+  {
+   "cat": "fitness",
+   "title": "Rennen op Tweede Kerstdag? Door het hele land rennen kinderen mee tijdens kerstruns",
+   "text": "Hardlopen op Tweede Kerstdag, je moet er maar zin in hebben. En dat hebben veel mensen.",
+   "url": "https://jeugdjournaal.nl/l/2645435",
+   "source": "NOS Jeugdjournaal"
   },
   {
    "cat": "fitness",
@@ -23,31 +30,24 @@
    "source": "NOS Jeugdjournaal"
   },
   {
-   "cat": "fitness",
-   "title": "Record verbroken: 18,6 miljoen euro opgehaald met Serious Request",
-   "text": "De inzamelingsactie Serious Request heeft een recordbedrag van 18,6 miljoen euro opgebracht. De 10-jarige Jens mocht het bedrag bekendmaken.",
-   "url": "https://jeugdjournaal.nl/l/2645271",
+   "cat": "gezondheid",
+   "title": "Bij deze tandarts kun je met Pokémonkaarten betalen",
+   "text": "Dat Pokémon-kaarten soms veel waard zijn, dat kon je al eerder zien in het Jeugdjournaal.",
+   "url": "https://jeugdjournaal.nl/l/2645466",
    "source": "NOS Jeugdjournaal"
   },
   {
    "cat": "gezondheid",
-   "title": "Kerstgroet verpleegkundigen uit Emmen is met miljoenen views hit op social media",
-   "text": "Een kerstboodschap van verpleegkundigen van zorginstelling Treant in Emmen is een grote hit op sociale media.",
-   "url": "https://nos.nl/l/2645395",
+   "title": "Bijzonder jaar voor Groninger Kerken na overname zes monumenten",
+   "text": "Maar liefst zes eeuwenoude kerken in Groningen kwamen dit jaar in andere handen. De rijksmonumenten zijn aan de zorg toevertrouwd van de stichting Groninger Kerken, die…",
+   "url": "https://nos.nl/l/2645439",
    "source": "NOS"
   },
   {
    "cat": "gezondheid",
-   "title": "Vervangen door AI: hoogopgeleide techwerkers in Silicon Valley vinden geen baan",
-   "text": "AI zorgt voor nieuwe goudkoorts onder beleggers en durfkapitalisten binnen en ver buiten techstad San Francisco.",
-   "url": "https://nos.nl/l/2645394",
-   "source": "NOS"
-  },
-  {
-   "cat": "gezondheid",
-   "title": "'Aantal jongeren dat hulp zoekt om te stoppen met vapen sterk gestegen'",
-   "text": "Een recordaantal jongeren van 12 tot en met 23 jaar probeert te stoppen met vapen. Dat schrijft RTL Nieuws op basis van cijfers van verschillende zorgorganisaties in…",
-   "url": "https://nos.nl/l/2645392",
+   "title": "Opnieuw mensen verdrukt in Nigeria, slachtoffers wilden gratis eten ophalen",
+   "text": "In Centraal-Nigeria zijn vandaag minstens twintig doden gevallen door drukte bij een voedseldistributiepunt. Vanwege kerst werd er gratis eten uitgedeeld.",
+   "url": "https://nos.nl/l/2645429",
    "source": "NOS"
   }
  ]
