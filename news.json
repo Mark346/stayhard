@@ -1,25 +1,46 @@
 {
- "updated": "2026-12-28T14:01+01:00",
+ "updated": "2026-12-29T13:29+01:00",
  "items": [
   {
+   "cat": "voetbal",
+   "title": "Met Pascal Jansen heeft Feyenoord opnieuw een gentleman als trainer",
+   "text": "\"Is dit hem, Rinus?\" lacht Pascal Jansen, wijzend naar een extreem dure bolide. \"Nee joh\", proest Rinus Israël.",
+   "url": "https://nos.nl/l/2645678",
+   "source": "NOS"
+  },
+  {
+   "cat": "voetbal",
+   "title": "SC Cambuur ontvangt recordbedrag door miljoenenverkoop Hamache aan Villarreal",
+   "text": "SC Cambuur heeft een clubrecord verbroken met de verkoop van Ilyes Hamache. De Frans-Algerijnse aanvaller vertrekt per direct naar Villarreal, de huidige nummer 7 uit de…",
+   "url": "https://nos.nl/l/2645662",
+   "source": "NOS"
+  },
+  {
    "cat": "fitness",
-   "title": "Jeugdjournaal Eindejaarstour dag 2",
+   "title": "Deze bekende mensen zijn in 2026 overleden",
+   "text": "In 2026 zijn meerdere bekende mensen overleden. Sommigen ken je misschien van televisie, muziek of sport.",
+   "url": "https://jeugdjournaal.nl/l/2645726",
+   "source": "NOS Jeugdjournaal"
+  },
+  {
+   "cat": "fitness",
+   "title": "Jeugdjournaal Eindejaarstour dag 3",
+   "text": "Hoe was jullie 2026? Dat willen we weten bij de Jeugdjournaal Eindejaarstour. Daarvoor fietst verslaggever Egbert vijf dagen dwars door Nederland.",
+   "url": "https://jeugdjournaal.nl/l/2645703",
+   "source": "NOS Jeugdjournaal"
+  },
+  {
+   "cat": "fitness",
+   "title": "Dit gebeurde er op de tweede dag van de Jeugdjournaal Eindejaarstour",
    "text": "Hoe was jullie 2026? Dat willen we weten bij de Jeugdjournaal Eindejaarstour. Daarvoor fietst verslaggever Egbert vijf dagen dwars door Nederland.",
    "url": "https://jeugdjournaal.nl/l/2645582",
    "source": "NOS Jeugdjournaal"
   },
   {
-   "cat": "fitness",
-   "title": "Colnago (94), grondlegger van de fiets van Merckx en Pogacar, overleden",
-   "text": "Wielerpionier Ernesto Colnago is op 94-jarige leeftijd overleden. De charismatische Italiaan begon in 1954 zijn gelijknamige fietsenmerk en stond daarmee aan de basis…",
-   "url": "https://nos.nl/l/2645561",
-   "source": "NOS"
-  },
-  {
-   "cat": "fitness",
-   "title": "Sportkampioenen redden skiër uit lawine: 'Heldendaad'",
-   "text": "Een heldhaftige actie van twee Franse topsporters. De broers hebben het leven gered van een skiër die door een lawine werd bedolven.",
-   "url": "https://jeugdjournaal.nl/l/2645499",
+   "cat": "gezondheid",
+   "title": "Er zijn veel zwerfkatten en dat komt door warm weer",
+   "text": "Dit jaar was een van de warmste jaren ooit gemeten in ons land. Dat zachte weer zorgde ook voor meer katten.",
+   "url": "https://jeugdjournaal.nl/l/2645649",
    "source": "NOS Jeugdjournaal"
   },
   {
@@ -27,20 +48,6 @@
    "title": "Dit was 2026: Ralph kreeg te horen dat hij de ziekte kanker heeft",
    "text": "Het einde van het jaar is in zicht en dus is het tijd om terug te blikken. In 2026 maakten jullie van alles mee.",
    "url": "https://jeugdjournaal.nl/l/2645538",
-   "source": "NOS Jeugdjournaal"
-  },
-  {
-   "cat": "gezondheid",
-   "title": "Britse premier neemt hond mee, zorgen om kat Larry: 'Hij houdt niet van honden'",
-   "text": "Het is een van de beroemdste katten ter wereld: kat Larry. Dat komt door zijn bijzondere baan. Hij vangt namelijk muizen voor de Britse premier.",
-   "url": "https://jeugdjournaal.nl/l/2645514",
-   "source": "NOS Jeugdjournaal"
-  },
-  {
-   "cat": "gezondheid",
-   "title": "Bij deze tandarts kun je met Pokémonkaarten betalen",
-   "text": "Dat Pokémon-kaarten soms veel waard zijn, dat kon je al eerder zien in het Jeugdjournaal.",
-   "url": "https://jeugdjournaal.nl/l/2645466",
    "source": "NOS Jeugdjournaal"
   }
  ]
